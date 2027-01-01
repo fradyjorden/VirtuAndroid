@@ -40,5 +40,12 @@ allprojects {
         maven {
             url = uri("$rootDir/XposedBridge/build/repo")
         }
+        // Mirrors legacy JCenter artifact me.weishu.exposed:exposed-xposedapi:0.4.6 (no ad SDKs included)
+        maven {
+            url = uri("https://artifactory.appodeal.com/appodeal")
+            content {
+                includeGroup("me.weishu.exposed")
+            }
+        }
     }
 }
