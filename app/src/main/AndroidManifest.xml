@@ -9,8 +9,7 @@
 
     <application
         android:name=".XApp"
-        android:debuggable="true"
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:process="@string/main_process_name"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
@@ -165,7 +164,7 @@
         <receiver
             android:name=".dev.CmdReceiver"
             android:enabled="true"
-            android:exported="true">
+            android:exported="false">
             <intent-filter>
                 <action android:name="${applicationId}.CMD" />
             </intent-filter>
