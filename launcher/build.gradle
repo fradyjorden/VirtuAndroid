@@ -16,7 +16,7 @@ plugins {
 
 android {
     namespace 'com.android.launcher3'
-    compileSdkVersion 35
+    compileSdkVersion 37
 
     defaultConfig {
         targetSdkVersion 35
