@@ -5,7 +5,7 @@ plugins {
 android {
     namespace = "com.virtualxposed.xposed"
     compileSdk {
-        version = release(37)
+        version = release(36)
     }
 
     buildFeatures {

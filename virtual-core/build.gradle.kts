@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.lody.virtual"
-    compileSdk = 37
+    compileSdk = 36
     version = "1.0"
 
     defaultConfig {
